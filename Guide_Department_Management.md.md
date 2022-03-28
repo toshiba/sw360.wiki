@@ -21,7 +21,6 @@
     "configRedmine":{
         "lastRunningTime":"${Last Running Time}",
         "pathFolder":"${Folder_path}",
-        "urlApiRedmine":"${API_redmine_URL}",
         "showFileLogFrom":${day}
       }
     }
@@ -30,7 +29,6 @@
     
 ```sh
     - ${Last Running Time}: Last Running Time of Schedule
-    - ${API_redmine_URL}: Url Api Redmine (e.g: "http://10.116.41.47:3000/redmine")
     - ${Folder_path}: path Folder contains files Inport,  end with '/' character (e.g: /home/redmine/)
     - ${day}: Get all log files in last "x" days in a directory and if the date is not set, default get all log files (e.g:10 days, 20 days, 30 days ,...)
 ```
